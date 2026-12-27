@@ -39,3 +39,4 @@ git push -u origin main
 
 ## Result
 Successfully pushed the repository to GitHub with zero exposed secrets.
+
