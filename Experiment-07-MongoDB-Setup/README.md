@@ -8,3 +8,4 @@ Connect via \mongosh\ and execute the commands in \setup.js\.
 
 ## Result
 Database studentDB and collection students created with one sample document persisted.
+
