@@ -15,3 +15,4 @@ query { students { id name age branch } }
 
 ## Result
 Successfully executed GraphQL queries returning all students and a single student by ID.
+
